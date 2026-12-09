@@ -12,6 +12,8 @@ that turns long AI chats into a clickable, navigable tree.
 > **This repository contains the open-source edition — a separate build from the official
 > Chrome Web Store release — published to promote the full version.**
 >
+> **Official website:** <https://chatgptmessagetree.com/>
+>
 > **Official release on the Chrome Web Store:**
 > <https://chromewebstore.google.com/detail/long-chatgpt-conversation/fklppbegohaleadmomfgjgpcighjheba>
 >
@@ -123,6 +125,8 @@ See the [official release](https://chromewebstore.google.com/detail/long-chatgpt
 ### Chrome Web Store (official release)
 
 [**Install Long ChatGPT Conversations**](https://chromewebstore.google.com/detail/long-chatgpt-conversation/fklppbegohaleadmomfgjgpcighjheba)
+
+Official website: <https://chatgptmessagetree.com/>
 
 ### From source (this open-source edition)
 

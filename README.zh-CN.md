@@ -10,6 +10,8 @@
 
 > **本仓库是开源版，与 Chrome 应用商店的正式版是两个不同的构建，用于推广完整版。**
 >
+> **官网：** <https://chatgptmessagetree.com/>
+>
 > **正式版（Chrome 应用商店）：**
 > <https://chromewebstore.google.com/detail/long-chatgpt-conversation/fklppbegohaleadmomfgjgpcighjheba>
 >
@@ -94,6 +96,8 @@ ChatGPT 的页面结构变化比其它平台更频繁，维护成本也最高。
 ### Chrome 应用商店（正式版）
 
 [**安装 Long ChatGPT Conversations**](https://chromewebstore.google.com/detail/long-chatgpt-conversation/fklppbegohaleadmomfgjgpcighjheba)
+
+官网：<https://chatgptmessagetree.com/>
 
 ### 从源码安装（本开源版）
 
